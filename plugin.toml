@@ -3,7 +3,7 @@ schema_version = 1
 [plugin]
 id          = "sabnzbd"
 name        = "SABnzbd"
-version     = "0.19.1"
+version     = "0.19.2"
 description = "Downloads from Usenet"
 without_it  = "No Usenet downloads"
 upstream    = "https://github.com/sabnzbd/sabnzbd"
